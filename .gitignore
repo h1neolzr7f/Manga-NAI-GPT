@@ -218,3 +218,5 @@ bundled_models/**
 !bundled_models/README.md
 !bundled_models/MANIFEST.json
 !bundled_models/.gitkeep
+
+.DS_Store
